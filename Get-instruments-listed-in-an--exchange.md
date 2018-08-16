@@ -41,4 +41,26 @@ The valid values for _strike_price_ can be found in the response of getStrikePri
 **`optionalParameters.put(Constants.OPTION_TYPE_KEY, "CE");`**<br/>
 **`optionalParameters.put(Constants.EXPIRY_DATE_KEY, "30Aug2018");`**<br/>
 **`optionalParameters.put(Constants.STRIKE_PRICE_KEY, "8000");`**<br/><br/>
-### The structure of the response
+
+### The response structure
+The return type of the  getAllInstruments(...) method consists of the following fields:<br/>
+1. **InstrumentRequest request**<br/>
+2. **List<Instrument> instruments**<br/>
+This is the actual list of instruments where each element contains the following information:<br/>
+i)    identifier<br/>
+ii)   name<br/>
+iii)  expiry<br/>
+iv)   StrikePrice<br/>
+v)    strikePrice<br/>
+vi)   product<br/>
+vii)  priceQuotationUnit<br/>
+viii) optionType<br/>
+ix)   productMonth<br/>
+x)    underlyingAsset<br/>
+	underlyingAssetExpiry;
+	indexName;
+	tradeSymbol;
+
+3. String responseMessage<br/>
+
+
