@@ -24,3 +24,4 @@ In another way you can get the list of instruments in an exchange in a filtered 
 **`}`**<br/>
 Here along with the valid exchange value, you can pass some optional parameters to filter the response.<br/>
 <u><b>The list of supported <key,value> pairs:</b></u><br>
+1. <Constants.INSTRUMENT_TYPE_KEY,<value>><br/>
