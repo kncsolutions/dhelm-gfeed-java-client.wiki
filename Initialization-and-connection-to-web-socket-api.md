@@ -7,7 +7,7 @@ See the following sample:<br/>
 **"API KEY"**-Your api key to connect to the web socket. 
 
 On successful connection you will get **"Authentication Complete!"** message.
-If there is an error during the connection, it will throw **WebSocketException** exception.
+If there is an error during the connection, it will throw **WebSocketException**.
 However, the system will automatically try to reconnect a number of times.
 
 Once the connection has been successfully established, you can call different methods to get necessary data in formatted manner as per your subscription.
