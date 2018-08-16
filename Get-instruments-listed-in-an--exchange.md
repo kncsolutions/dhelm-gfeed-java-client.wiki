@@ -22,3 +22,4 @@ In another way you can get the list of instruments in an exchange in a filtered 
 **`public InstrumentResponse getAllInstruments(String exchange,Map<String,String> optionalParameters) {`**<br/>
   **`..........................`**<br/>
 **`}`**<br/>
+Here along with the valid exchange value, you can pass some optional parameters to filter the response.
