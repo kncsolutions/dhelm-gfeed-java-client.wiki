@@ -40,4 +40,5 @@ The valid values for _strike_price_ can be found in the response of getStrikePri
 **`optionalParameters.put(Constants.PRODUCT_KEY, "BANKNIFTY");`**<br/>
 **`optionalParameters.put(Constants.OPTION_TYPE_KEY, "CE");`**<br/>
 **`optionalParameters.put(Constants.EXPIRY_DATE_KEY, "30Aug2018");`**<br/>
-**`optionalParameters.put(Constants.STRIKE_PRICE_KEY, "8000");`**<br/>
+**`optionalParameters.put(Constants.STRIKE_PRICE_KEY, "8000");`**<br/><br/>
+### The structure of the response
