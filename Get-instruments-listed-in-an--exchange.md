@@ -16,3 +16,5 @@ Example.<br/>
 	**`);`**<br/>
    **`}`**<br/>
 **`}`**<br/>
+A word of caution is that, when calling this method it is going to dump really huge data set which might sometimes become difficult to handle. So, use this method only when necessary.
+In another way you can get the list of instruments in an exchange in a filtered way.
