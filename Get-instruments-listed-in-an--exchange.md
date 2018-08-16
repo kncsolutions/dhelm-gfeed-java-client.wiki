@@ -58,6 +58,7 @@ _**iv)   StrikePrice**_<br/>
 _**v)    strikePrice**_<br/>
 **Type :** String<br/>
 _**vi)   product**_<br/>
+**Type :** String<br/>
 _**vii)  priceQuotationUnit**_<br/>
 **Type :** String<br/>
 _**viii) optionType**_<br/>
