@@ -26,3 +26,5 @@ Here along with the valid exchange value[use [getSubscribedExchanges()](https://
 <u><b>The list of supported <key,value> pairs:</b></u><br>
 1. **<Constants.INSTRUMENT_TYPE_KEY,_instrument_type_value_>**<br/>
 The valid values for _instrument_type_value_ can be found in the response of getInstumentTypes(...) method.
+2. **<Constants.PRODUCT_KEY,_product_value_>**<br/>
+The valid values for _product_value_ can be found in the response of getProducts(...) method.
