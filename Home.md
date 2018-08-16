@@ -3,3 +3,5 @@ Programmatic access to data obviously provides better control over your algorith
 
 If java is your favorite language for stock market data analysis, then **Dhelm-gfeed-client** will provide you the adapter to plug data from web socket api into your application. 
 
+For detailed integration and usage guidelines, please read through the pages.
+
