@@ -34,7 +34,7 @@ The valid values for _option_type_ can be found in the response of getOptionType
 The valid values for _expiry_date_ can be found in the response of getExpiryDates(...) method.
 5. **<Constants.STRIKE_PRICE_KEY,_strike_price_>**<br/>
 The valid values for _strike_price_ can be found in the response of getStrikePrices(...) method.<br/><br/>
-<u><b>Sample optional parameters map</b></u>
+<u><b>Sample optional parameters map</b></u><br/>
 **`Map<String,String> optionalParameters = new HashMap<String,String>();`**<br/>
 **`optionalParameters.put(Constants.INSTRUMENT_TYPE_KEY, "FUTIDX");`**<br/>
 **`optionalParameters.put(Constants.PRODUCT_KEY, "BANKNIFTY");`**<br/>
