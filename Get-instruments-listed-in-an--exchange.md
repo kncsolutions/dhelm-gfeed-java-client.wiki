@@ -73,8 +73,8 @@ _**xii)  indexName**_<br/>
 **Type :** String<br/>
 _**xiii) tradeSymbol**_<br/>
 **Type :** String<br/>
-All are public  variables.
 
 3. **`String responseMessage`**<br/>
+The valid response equals to `Constants.INSTRUMENT_RESULT_RESPONSE`.
 
 
