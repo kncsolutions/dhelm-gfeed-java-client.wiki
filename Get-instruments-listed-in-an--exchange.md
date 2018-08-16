@@ -75,6 +75,6 @@ _**xiii) tradeSymbol**_<br/>
 **Type :** String<br/>
 All are public  variables.
 
-3. String responseMessage<br/>
+3. **`String responseMessage`**<br/>
 
 
