@@ -3,8 +3,8 @@ To get the list of subscribed exchanges, you have to call the following method:<
 **`...................`**<br/>
 **`}`**<br/>
 
-Upon successful execution of this function, you will get the list of subscribed exchanges by you in formatted way.
-One example for calling the method:<br/>
+Upon successful execution of this function, you will get the list of subscribed exchanges in formatted way.
+One example usage for the method:<br/>
 **`ExchangeList l=gc.getSubscribedExchanges();`**<br/>
  **`for(int i=0;i<l.exchanges.size();i++) {`**<br/>
         **`System.out.println(l.exchanges.get(i).exchange);`**<br/>
