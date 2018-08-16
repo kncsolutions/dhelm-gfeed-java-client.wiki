@@ -22,7 +22,7 @@ In another way you can get the list of instruments in an exchange in a filtered 
 **`public InstrumentResponse getAllInstruments(String exchange,Map<String,String> optionalParameters) {`**<br/>
   **`..........................`**<br/>
 **`}`**<br/>
-Here along with the valid exchange value[use [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.) to see the valid values], you can pass some optional parameters to filter the response using Map. Here point to be noted is that, for the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. The valid values can be obtained by calling other methods.<br/>
+Here along with the valid exchange value[use [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.) to see the valid values], you can pass some optional parameters to filter the response using Map. Here point to be noted is that, for the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. The valid values can be obtained by calling other methods.<br/><br/>
 <u><b>The list of supported <key,value> pairs:</b></u><br>
 1. **<Constants.INSTRUMENT_TYPE_KEY,_instrument_type_value_>**<br/>
 The valid values for _instrument_type_value_ can be found in the response of getInstumentTypes(...) method.
@@ -33,5 +33,5 @@ The valid values for _option_type_ can be found in the response of getOptionType
 4. **<Constants.EXPIRY_DATE_KEY,_expiry_date_>**<br/>
 The valid values for _expiry_date_ can be found in the response of getExpiryDates(...) method.
 5. **<Constants.STRIKE_PRICE_KEY,_strike_price_>**<br/>
-The valid values for _strike_price_ can be found in the response of getStrikePrices(...) method.<br>
+The valid values for _strike_price_ can be found in the response of getStrikePrices(...) method.<br/><br/>
 <u><b>Sample optional parameters map</b></u>
