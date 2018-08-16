@@ -28,3 +28,7 @@ Here along with the valid exchange value[use [getSubscribedExchanges()](https://
 The valid values for _instrument_type_value_ can be found in the response of getInstumentTypes(...) method.
 2. **<Constants.PRODUCT_KEY,_product_value_>**<br/>
 The valid values for _product_value_ can be found in the response of getProducts(...) method.
+3. **<Constants.OPTION_TYPE_KEY,_option_type_>**<br/>
+The valid values for _option_type_ can be found in the response of getOptionTypes(...) method.
+4. **<Constants.EXPIRY_DATE_KEY,_expiry_date_>**<br/>
+The valid values for _expiry_date_ can be found in the response of getExpiryDates(...) method.
