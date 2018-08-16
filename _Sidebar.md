@@ -1,2 +1,2 @@
-### [Home](https://github.com/kncsolutions/dhelm-gfeed-client/wiki)
-### [Initialization and connection to web socket api](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Initialization-and-connection-to-web-socket-api)
+1. [Home](https://github.com/kncsolutions/dhelm-gfeed-client/wiki)
+2. [Initialization and connection to web socket api](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Initialization-and-connection-to-web-socket-api)
