@@ -46,32 +46,32 @@ The valid values for _strike_price_ can be found in the response of getStrikePri
 The return type of the  getAllInstruments(...) method consists of the following fields:<br/>
 1. **`InstrumentRequest request`**<br/>
 2. **`List<Instrument> instruments`**<br/>
-This is the actual list of instruments where each element contains the following information:<br/>
-i)    identifier<br/>
-    Type : String
-ii)   name<br/>
-Type : String
-iii)  expiry<br/>
-Type : String
-iv)   StrikePrice<br/>
-Type : double
-v)    strikePrice<br/>
-Type : String
-vi)   product<br/>
-vii)  priceQuotationUnit<br/>
-Type : String
-viii) optionType<br/>
-Type : String
-ix)   productMonth<br/>
-Type : String
-x)    underlyingAsset<br/>
-Type : String
-xi)   underlyingAssetExpiry<br/>
-Type : String
-xii)  indexName<br/>
-Type : String
-xiii) tradeSymbol<br/>
-Type : String
+This is the actual list of instruments where each element contains the following information. All are public fields.<br/>
+_**i)    identifier**_<br/>
+    **Type :** String<br/>
+_**ii)   name**_<br/>
+Type : String<br/>
+_**iii)  expiry**_<br/>
+**Type :** String<br/>
+_**iv)   StrikePrice**_<br/>
+**Type :** double<br/>
+_**v)    strikePrice**_<br/>
+**Type :** String<br/>
+_**vi)   product**_<br/>
+_**vii)  priceQuotationUnit**_<br/>
+**Type :** String<br/>
+_**viii) optionType**_<br/>
+**Type :** String<br/>
+_**ix)   productMonth**_<br/>
+**Type :** String<br/>
+_**x)    underlyingAsset**_<br/>
+**Type :** String<br/>
+_**xi)   underlyingAssetExpiry**_<br/>
+**Type :** String<br/>
+_**xii)  indexName**_<br/>
+**Type :** String<br/>
+_**xiii) tradeSymbol**_<br/>
+**Type :** String<br/>
 All are public  variables.
 
 3. String responseMessage<br/>
