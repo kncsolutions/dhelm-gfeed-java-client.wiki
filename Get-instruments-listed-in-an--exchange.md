@@ -44,22 +44,35 @@ The valid values for _strike_price_ can be found in the response of getStrikePri
 
 ### The response structure
 The return type of the  getAllInstruments(...) method consists of the following fields:<br/>
-1. **InstrumentRequest request**<br/>
-2. **List<Instrument> instruments**<br/>
+1. **`InstrumentRequest request`**<br/>
+2. **`List<Instrument> instruments`**<br/>
 This is the actual list of instruments where each element contains the following information:<br/>
 i)    identifier<br/>
+    Type : String
 ii)   name<br/>
+Type : String
 iii)  expiry<br/>
+Type : String
 iv)   StrikePrice<br/>
+Type : double
 v)    strikePrice<br/>
+Type : String
 vi)   product<br/>
 vii)  priceQuotationUnit<br/>
+Type : String
 viii) optionType<br/>
+Type : String
 ix)   productMonth<br/>
+Type : String
 x)    underlyingAsset<br/>
-	underlyingAssetExpiry;
-	indexName;
-	tradeSymbol;
+Type : String
+xi)   underlyingAssetExpiry<br/>
+Type : String
+xii)  indexName<br/>
+Type : String
+xiii) tradeSymbol<br/>
+Type : String
+All are public  variables.
 
 3. String responseMessage<br/>
 
