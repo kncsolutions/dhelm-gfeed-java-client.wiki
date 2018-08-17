@@ -30,6 +30,6 @@ The return type of the getSearchedInstruments(...) method is `InstrumentResponse
 It consists of the following fields.<br/>
 1.**`InstrumentRequest request`**<br/>
 2.**`List<Instrument> instruments`**<br/>
-To get the details of the response visit [here](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange#the-response-structure).<br/>
+To get the details of the list visit [here](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange#the-response-structure).<br/>
 3.**`String responseMessage`**<br/>
 The valid response equals to `Constants.INSTRUMENT_SEARCH_RESULT_RESPONSE`.
