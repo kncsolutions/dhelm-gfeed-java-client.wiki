@@ -1,3 +1,4 @@
+
 To search for instruments with given keyword, you have to call the method 
 ```java
 public InstrumentResponse getSearchedInstruments(String exchange,String searchKey) {
@@ -9,5 +10,18 @@ To call this method you  have to pass the value of the exchange. The value must 
 >Example.<br/>
 ```java
 GfeedClient gc=new GfeedClient("WEB SOCKET ENDPOINT URL","API KEY");
-gc.getSearchedInstruments("NSE", "SBIN");
+...................................
+InstrumentResponse ir=gc.getSearchedInstruments("NSE", "SBIN");
+if(ir.instruments!=null){
+for(int i=0;i<ir.instruments.size();i++) {
+    System.out.println(
+	(i+1)+ "::Name : "+	ir.instruments.get(i).name+
+	"  Symbol : "+	ir.instruments.get(i).tradeSymbol+
+        " Identifier : "+	ir.instruments.get(i).identifier+
+	"  Exchange : "+	ir.request.exchange
+	);
+   }
+}
 ```
+In the above example "SBIN" is the search keyword.
+[NB: The getSearchedInstruments(...) method will return maximum 20 results matching the search keyword]
