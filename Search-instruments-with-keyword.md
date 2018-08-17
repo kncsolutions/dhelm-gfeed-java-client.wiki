@@ -25,3 +25,11 @@ for(int i=0;i<ir.instruments.size();i++) {
 ```
 In the above example "SBIN" is the search keyword.<br/>
 **[NB: The getSearchedInstruments(...) method will return maximum 20 results matching the search keyword]**
+### The response structure
+The return type of the getSearchedInstruments(...) method is `InstrumentResponse`.<br/>
+It consists of the following fields.
+```
+- InstrumentRequest request
+-List<Instrument> instruments
+-String responseMessage
+```
