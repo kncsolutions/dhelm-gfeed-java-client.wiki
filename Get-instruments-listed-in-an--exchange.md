@@ -8,6 +8,7 @@ public InstrumentResponse getAllInstruments(String exchange) {
 Here at the time of calling the method you just have to pass the value of the exchange. The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
 >**_Example._**<br/>
 ```Java
+GfeedClient gc=new GfeedClient("WEB SOCKET ENDPOINT URL","API KEY");
 InstrumentResponse ir=gc.getAllInstruments("NSE");
 if(ir.instruments!=null){
 for(int i=0;i<ir.instruments.size();i++) {
