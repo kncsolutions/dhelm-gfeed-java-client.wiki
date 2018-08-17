@@ -7,17 +7,19 @@ public InstrumentResponse getAllInstruments(String exchange) {
 ```
 Here at the time of calling the method you just have to pass the value of the exchange. The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
 Example.<br/>
-**`InstrumentResponse ir=gc.getAllInstruments("NSE");`**<br/>
-**`if(ir.instruments!=null){`**<br/>
-**`for(int i=0;i<ir.instruments.size();i++) {`**<br/>
-    **`System.out.println(`**<br/>
-	**`(i+1)+ "::Name : "+	ir.instruments.get(i).name+`**<br/>
-	**`"  Symbol : "+	ir.instruments.get(i).tradeSymbol+`**<br/>
-        **`" Identifier : "+	ir.instruments.get(i).identifier+`**<br/>
-	**`"  Exchange : "+	ir.request.exchange`**<br/>
-	**`);`**<br/>
-   **`}`**<br/>
-**`}`**<br/>
+```
+InstrumentResponse ir=gc.getAllInstruments("NSE");
+if(ir.instruments!=null){
+for(int i=0;i<ir.instruments.size();i++) {
+    System.out.println(
+	(i+1)+ "::Name : "+	ir.instruments.get(i).name+
+	"  Symbol : "+	ir.instruments.get(i).tradeSymbol+
+        " Identifier : "+	ir.instruments.get(i).identifier+
+	"  Exchange : "+	ir.request.exchange
+	);
+   }
+}
+```
 A word of caution is that, when calling this method it is going to dump really huge data set which might sometimes become difficult to handle. So, use this method only when necessary.
 In another way you can get the list of instruments in an exchange in a filtered way.
 ### Get filtered list of instruments
