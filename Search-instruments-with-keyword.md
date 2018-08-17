@@ -1,4 +1,4 @@
-
+You can get the list of instruments through manual search providing search keyword.
 To search for instruments with given keyword, you have to call the method 
 ```java
 public InstrumentResponse getSearchedInstruments(String exchange,String searchKey) {
@@ -23,5 +23,5 @@ for(int i=0;i<ir.instruments.size();i++) {
    }
 }
 ```
-In the above example "SBIN" is the search keyword.
-[NB: The getSearchedInstruments(...) method will return maximum 20 results matching the search keyword]
+In the above example "SBIN" is the search keyword.<br/>
+**[NB: The getSearchedInstruments(...) method will return maximum 20 results matching the search keyword]**
