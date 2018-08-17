@@ -6,7 +6,7 @@ public InstrumentResponse getAllInstruments(String exchange) {
 }
 ```
 Here at the time of calling the method you just have to pass the value of the exchange. The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
->Example.<br/>
+>**_Example._**<br/>
 ```Java
 InstrumentResponse ir=gc.getAllInstruments("NSE");
 if(ir.instruments!=null){
@@ -73,6 +73,12 @@ This is the actual list of instruments where each element contains the following
 
 <br/>
 
+>**_Example_**<br/>
+To print the identifier for the first instrument in the `instruments` List you an write
+```java
+InstrumentResponse ir=gc.getAllInstruments("NSE");
+System.out.println(ir.instruments.get(0).identifier);
+```
 
 3. **`String responseMessage`**<br/>
 The valid response equals to `Constants.INSTRUMENT_RESULT_RESPONSE`.
