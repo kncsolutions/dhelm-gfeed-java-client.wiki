@@ -49,37 +49,30 @@ optionalParameters.put(Constants.OPTION_TYPE_KEY, "CE");
 optionalParameters.put(Constants.EXPIRY_DATE_KEY, "30Aug2018");
 optionalParameters.put(Constants.STRIKE_PRICE_KEY, "8000");
 ```
+
 ### The response structure
 The return type of the  getAllInstruments(...) method consists of the following fields:<br/>
 1. **`InstrumentRequest request`**<br/>
 2. **`List<Instrument> instruments`**<br/>
 This is the actual list of instruments where each element contains the following information. All are public fields.<br/>
-_**i)    identifier**_<br/>
-    **Type :** String<br/>
-_**ii)   name**_<br/>
-Type : String<br/>
-_**iii)  expiry**_<br/>
-**Type :** String<br/>
-_**iv)   StrikePrice**_<br/>
-**Type :** double<br/>
-_**v)    strikePrice**_<br/>
-**Type :** String<br/>
-_**vi)   product**_<br/>
-**Type :** String<br/>
-_**vii)  priceQuotationUnit**_<br/>
-**Type :** String<br/>
-_**viii) optionType**_<br/>
-**Type :** String<br/>
-_**ix)   productMonth**_<br/>
-**Type :** String<br/>
-_**x)    underlyingAsset**_<br/>
-**Type :** String<br/>
-_**xi)   underlyingAssetExpiry**_<br/>
-**Type :** String<br/>
-_**xii)  indexName**_<br/>
-**Type :** String<br/>
-_**xiii) tradeSymbol**_<br/>
-**Type :** String<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+|  **_identifier_**   | String |
+|  **_name_**   | String |
+|  **_expiry_**   | String |
+|  **_strikePrice_**   | double |
+|  **_product_**   | String |
+|  **_priceQuotationUnit_**   | String |
+|  **_optionType_**   | String |
+|  **_productMonth_**   | String |
+|  **_underlyingAsset_**   | String |
+|  **_underlyingAssetExpiry_**   | String |
+|  **_indexName_**   | String |
+|  **_tradeSymbol_**   | String |
+
+<br/>
+
 
 3. **`String responseMessage`**<br/>
 The valid response equals to `Constants.INSTRUMENT_RESULT_RESPONSE`.
