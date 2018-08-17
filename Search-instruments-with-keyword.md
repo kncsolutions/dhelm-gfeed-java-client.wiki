@@ -29,7 +29,7 @@ In the above example "SBIN" is the search keyword.<br/>
 The return type of the getSearchedInstruments(...) method is `InstrumentResponse`.<br/>
 It consists of the following fields.
 ```
-- InstrumentRequest request
--List<Instrument> instruments
--String responseMessage
+InstrumentRequest request
+List<Instrument> instruments
+String responseMessage
 ```
