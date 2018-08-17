@@ -33,3 +33,4 @@ InstrumentRequest request
 List<Instrument> instruments
 String responseMessage
 ```
+To get the details of the response visit [here](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange#the-response-structure).
