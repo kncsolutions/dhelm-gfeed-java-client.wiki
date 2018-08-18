@@ -21,7 +21,7 @@ _**For the second variant of the method**_
 - _**`optionalParams`**_ : <br/>
 For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
 <u><b>The list of supported <key,value> pairs:</b></u><br>
-1. **<Constants.PERIODICTY_KEY,periodicity>**<br/>
+1. **<Constants.PERIODICITY_KEY,periodicity>**<br/>
 where periodicty must be from **_`{Constants.PERIODICITY_HOUR,Constants.PERIODICITY_MINUTE}`_** .<br/>
 2.**<Constants.PERIOD_KEY,period>**<br/>
 where period must be from **_`{"1","2","3",....}`_**.<br/>
