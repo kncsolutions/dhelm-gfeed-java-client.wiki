@@ -81,6 +81,11 @@ _**`instrumentIdentifiers`**_ : You have to pass the array of  identifiers for t
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
-List<LastQuote> lastQuotes=gc.getLastQuote("NSE", "SBIN");
-System.out.println(lastQuotes.get(0).toString());
+String [] scrp=new String[] {"SBIN","BPCL","INFY"};
+LastQuoteList lastQuotes=gc.getLastQuoteList("NSE", scrp));
+System.out.println(lastQuotes.lastQuotes.get(0).toString());
 ```
+### The response structure
+The successful execution of this `getLastQuoteList(...)` method will return the `LastQuoteList` which will contain the following information:
+1. _**List<LastQuote> lastQuotes**_<br/>
+In this list each individual item will contain the `LastQuote` details of the corresponding instrument. For `LastQuote` details see 
