@@ -25,7 +25,7 @@ For the map which has to be passed as argument, the Keys of the <key,value> pair
 where periodicty must be from **_`{Constants.PERIODICITY_HOUR,Constants.PERIODICITY_MINUTE}`_** .<br/>
 2.**<Constants.PERIOD_KEY,period>**<br/>
 where period must be from **_`{"1","2","3",....}`_**.<br/>
->_**Example**_
+>_**Example(A)**_
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
@@ -57,7 +57,11 @@ It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains follow
 |  **_open_**   | double |
 |  **_tradedQty_**   | int |
 |  **_openInterest_**  | double |
-
+>_**Example(B)**_<br/>
+To print the traded quantity of the first item in the `QuoteSnapshotList qsl1` of `Example(A)` use the following code:<br/>
+```java
+System.out.println(qsl1.quoteSnapshotList.get(0).lastTradeTime);
+```
 _**[NB:]**_<br/>
 - The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
 To get the time in human readable format two methods are there.<br/>
@@ -66,3 +70,6 @@ public String getLastTradedTime() {
 ......
 }
 ```
+This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
+>_**Example(C)**_<br/>
+System.out.println(qsl1.quoteSnapshotList.get(0).getLastTradedTime());
