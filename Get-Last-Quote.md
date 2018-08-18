@@ -48,7 +48,7 @@ System.out.println(lastQuote.ltp);
 ```
 
 _**[NB:]**_<br/>
--For a valid response the _**message**_ equals to `Constants.LAST_QUOTE_RESULT_MESSAGE`.
+-For a valid response the _**message**_ equals to `Constants.LAST_QUOTE_RESULT_MESSAGE`.<br/>
 -The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
 To get the time in human readable format two methods are there.<br/>
 ```java
