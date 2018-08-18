@@ -66,3 +66,4 @@ This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
 System.out.println(lastQuote.getLastTradedTime());
 System.out.println(lastQuote.getserverTime());
 ```
+## Get last quote of multiple instruments.
