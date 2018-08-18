@@ -12,5 +12,5 @@ public QuoteSnapshotList getQutoteSnapshot(String exchange,
                      Map<String,String> optionalParams) {
 ......
 }
-The first one is for default settings and in the second one optional parameters can be passed.<br/> 
 ``` 
+The first one is for default settings and in the second one optional parameters can be passed.<br/> 
