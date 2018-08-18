@@ -14,3 +14,19 @@ public QuoteSnapshotList getQutoteSnapshot(String exchange,
 }
 ``` 
 The first one is for default settings and in the second one optional parameters can be passed.<br/> 
+>_**Example**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+String [] scrp=new String[] {"SBIN","BPCL","INFY"};
+//Call with default settings.
+QuoteSnapshotList qsl1=gc.gc.getQutoteSnapshot("NSE", scrp);
+System.out.println(qsl1.quoteSnapshotList.get(0).toString());
+Map<String,String> opq=new HashMap<String,String>();
+opq.put(Constants.PERIODICTY_KEY, Constants.PERIODICITY_HOUR);
+opq.put(Constants.PERIOD_KEY, "1");
+//Call with optional parameters
+QuoteSnapshotList qsl2=gc.gc.getQutoteSnapshot("NSE", scrp,opq);
+System.out.println(qsl2.quoteSnapshotList.get(0).toString());
+
+```
