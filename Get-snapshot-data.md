@@ -59,9 +59,8 @@ It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains follow
 |  **_openInterest_**  | double |
 >_**Example(B)**_<br/>
 >To print the traded quantity of the first item in the `QuoteSnapshotList qsl1` of `Example(A)` use the following code:<br/>
-```java
-System.out.println(qsl1.quoteSnapshotList.get(0).lastTradeTime);
-```
+>`System.out.println(qsl1.quoteSnapshotList.get(0).lastTradeTime);`
+
 _**[NB:]**_<br/>
 - The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
 To get the time in human readable format two methods are there.<br/>
