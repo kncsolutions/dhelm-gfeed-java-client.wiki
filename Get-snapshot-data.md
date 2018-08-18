@@ -57,3 +57,12 @@ It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains follow
 |  **_open_**   | double |
 |  **_tradedQty_**   | int |
 |  **_openInterest_**  | double |
+
+_**[NB:]**_<br/>
+- The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
+To get the time in human readable format two methods are there.<br/>
+```java
+public String getLastTradedTime() {
+......
+}
+```
