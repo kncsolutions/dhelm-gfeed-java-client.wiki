@@ -41,3 +41,7 @@ QuoteSnapshotList qsl2=gc.gc.getQutoteSnapshot("NSE", scrp,opq);
 System.out.println(qsl2.quoteSnapshotList.get(0).toString());
 
 ```
+### The response structure
+Both the variants of the `getQutoteSnapshot(...)` method returns `QuoteSnapshotList` which contains the following information.
+1. _**`List<QuoteSnapshot> quoteSnapshotList`**_<br/>
+It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains following fields:
