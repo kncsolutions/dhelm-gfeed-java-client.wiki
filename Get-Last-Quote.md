@@ -88,4 +88,6 @@ System.out.println(lastQuotes.lastQuotes.get(0).toString());
 ### The response structure
 The successful execution of this `getLastQuoteList(...)` method will return the `LastQuoteList` which will contain the following information:
 1. _**List<LastQuote> lastQuotes**_<br/>
-In this list each individual item will contain the `LastQuote` details of the corresponding instrument. For `LastQuote` details see [see](###The-response-structure)
+In this list each individual item will contain the `LastQuote` details of the corresponding instrument. For `LastQuote` details see [here](#the-response-structure).
+2. _**String message**_<br/>
+In a valid response the message should be equal to `Constants.LAST_QUOTE_ARRAY_RESULT_MESSAGE`.
