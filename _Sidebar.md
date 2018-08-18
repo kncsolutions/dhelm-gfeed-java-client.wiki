@@ -4,3 +4,4 @@
 4. [Get instruments listed in an exchange](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange)
 5. [Search instruments with keyword](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Search-instruments-with-keyword)
 6. [Get Last Quote](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-Last-Quote)
+7. [Get snapshot data](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-snapshot-data)
