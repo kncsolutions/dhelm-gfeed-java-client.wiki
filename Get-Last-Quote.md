@@ -20,23 +20,23 @@ The getLastQuote(...) method returns `LastQuote` object. It consists of the foll
 
 | Variable Name | Type |
 |:---:|:---:|
-|  exchange   | String |
-|  instrumentIdentifier   | String |
-|  lastTradeTime   | long |
-|  serverTime   | long |
-|  averageTradedPrice   | double |
-|  buyprice   | double |
-|  buyQty   | int |
-|  close   | double |
-|  high   | double |
-|  low   | double |
-|  ltp   | double |
-|  lastTradedQty   | int |
-|  open   | double |
-|  openInterest  | double |
-|  sellPrice  | double |
-|  sellQty   | int |
-|  totalQtyTraded   | long |
-|  value   | double |
-|  preOpen | boolean |
-| message | String |
+|  **_exchange_**  | String |
+|  **_instrumentIdentifier_**   | String |
+|  **_lastTradeTime_**   | long |
+|  **_serverTime_**   | long |
+|  **_averageTradedPrice_**   | double |
+|  **_buyprice_**   | double |
+|  **_buyQty_**   | int |
+|  **_close_**   | double |
+|  **_high_**   | double |
+|  **_low_**   | double |
+|  **_ltp_**   | double |
+|  **_lastTradedQty_**   | int |
+|  **_open_**   | double |
+|  **_openInterest_**  | double |
+|  **_sellPrice_**  | double |
+|  **_sellQty_**   | int |
+|  **_totalQtyTraded_**   | long |
+|  **_value_**   | double |
+|  **_preOpen_** | boolean |
+| **_message_** | String |
