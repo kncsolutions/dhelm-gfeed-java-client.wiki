@@ -44,4 +44,16 @@ System.out.println(qsl2.quoteSnapshotList.get(0).toString());
 ### The response structure
 Both the variants of the `getQutoteSnapshot(...)` method returns `QuoteSnapshotList` which contains the following information.
 1. _**`List<QuoteSnapshot> quoteSnapshotList`**_<br/>
-It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains following fields:
+It is a collection of items of type QuoteSnapshot. QuoteSnapshot contains following fields:<br/> 
+
+| Variable Name | Type |
+|:---:|:---:|
+|  **_exchange_**  | String |
+|  **_instrumentIdentifier_**   | String |
+|  **_lastTradeTime_**   | long |
+|  **_close_**   | double |
+|  **_high_**   | double |
+|  **_low_**   | double |
+|  **_open_**   | double |
+|  **_tradedQty_**   | int |
+|  **_openInterest_**  | double |
