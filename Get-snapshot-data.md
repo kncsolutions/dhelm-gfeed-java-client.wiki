@@ -73,3 +73,6 @@ public String getLastTradedTime() {
 This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
 >_**Example(C)**_<br/>
 >`System.out.println(qsl1.quoteSnapshotList.get(0).getLastTradedTime());`
+
+2. _**`String message`**_
+For a valid response the message will be equal to `Constants.SNAPSHOT_RESULT_MESSAGE`.
