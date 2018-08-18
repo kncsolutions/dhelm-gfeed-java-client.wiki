@@ -15,3 +15,28 @@ GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 LastQuote lastQuote=gc.getLastQuote("NSE", "SBIN");
 System.out.println(lastQuote.toString());
 ```
+### The response structure
+The getLastQuote(...) method returns `LastQuote` object. It consists of the following public members:<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+|  exchange   | String |
+|  instrumentIdentifier   | String |
+|  lastTradeTime   | long |
+|  serverTime   | long |
+|  averageTradedPrice   | double |
+|  buyprice   | double |
+|  buyQty   | int |
+|  close   | double |
+|  high   | double |
+|  low   | double |
+|  ltp   | double |
+|  lastTradedQty   | int |
+|  open   | double |
+|  openInterest  | double |
+|  sellPrice  | double |
+|  sellQty   | int |
+|  totalQtyTraded   | long |
+|  value   | double |
+|  preOpen | boolean |
+| message | String |
