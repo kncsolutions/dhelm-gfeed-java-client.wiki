@@ -40,3 +40,9 @@ The getLastQuote(...) method returns `LastQuote` object. It consists of the foll
 |  **_value_**   | double |
 |  **_preOpen_** | boolean |
 | **_message_** | String |
+
+>**_Example_**<br/>
+To print the last traded price of the instrument from the `lastQuote` in the above example use the following code:
+```java
+System.out.println(lastQuote.ltp);
+```
