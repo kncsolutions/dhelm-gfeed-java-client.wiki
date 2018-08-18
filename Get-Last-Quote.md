@@ -47,4 +47,12 @@ To print the last traded price of the instrument from the `lastQuote` in the abo
 System.out.println(lastQuote.ltp);
 ```
 
-[NB:]<br/>
+_**[NB:]**_<br/>
+The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
+To get the time in human readable format two methods are there.<br/>
+```java
+public String getLastTradedTime() {
+......
+}
+```
+This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
