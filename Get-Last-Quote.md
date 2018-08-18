@@ -54,5 +54,14 @@ To get the time in human readable format two methods are there.<br/>
 public String getLastTradedTime() {
 ......
 }
+public String getserverTime() {
+........
+}
+
 ```
 This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
+>_**Example**_<br/>
+```java
+System.out.println(lastQuote.getLastTradedTime());
+System.out.println(lastQuote.getserverTime());
+```
