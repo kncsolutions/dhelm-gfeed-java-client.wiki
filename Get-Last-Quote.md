@@ -46,3 +46,5 @@ To print the last traded price of the instrument from the `lastQuote` in the abo
 ```java
 System.out.println(lastQuote.ltp);
 ```
+
+[NB:]<br/>
