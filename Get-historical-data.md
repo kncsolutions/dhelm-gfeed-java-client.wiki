@@ -25,3 +25,8 @@ This is an optional parameter. The default value is `"1"`. This is an optional p
 5. **<Constants.MAX_KEY,max>**<br/>
 This is also optional,where the value of max must be from **_`{"0","1","2","3",....}`_**.<br/>
 It indicates the number of records to be fetched. Default value is "0", which implies that all the available records must be fetched.<br/> 
+>_**Example(A)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+```
