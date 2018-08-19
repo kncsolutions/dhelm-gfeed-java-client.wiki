@@ -59,3 +59,20 @@ It is the collection of items of _**`HistoricalData`**_ type. Each item in the c
 |**_low_**|double |
 |**_close_**|double |
 
+The lastTradeTime  is returned in unix timestamp.
+To get the time in human readable format use the method _**`getDateTime()`**_.<br/>
+>_**Example(B)**_<br/>
+>To print the ohlc and volume data from the `hist` variable of Example(A) the following code segment can be used
+```java
+for(int i=0;i<hist.historicalData.size();i++){
+System.out.println(
+             hist.historicalData.get(i).getDateTime()+":"
+             hist.historicalData.get(i).open+"-"+
+             hist.historicalData.get(i).high+"-"+
+             hist.historicalData.get(i).low+"-"+
+             hist.historicalData.get(i).close+"-"+
+             hist.historicalData.get(i).volume
+                  );
+}
+```
+
