@@ -39,3 +39,23 @@ System.out.println(hist.historicalData.get(0).toString());
 ```
 ### The response structure
 The `getHistoricalData(...)` returns `_**HistoricalDataResponse`**_. It contains the following information:<br/>
+1. _**`HistoricalDataRequest request`**_
+2. _**`List<HistoricalData> historicalData`**_<br/>
+It is the collection of items of _**`HistoricalData`**_ type. Each item in the collection may contain the following fields.<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_lastTradeTime_** |long |
+|**_ltp_**|double|
+| **_quotationLot_**| int|
+|**_volume_**|long |
+|**_openInterest_**|double |
+|**_buyPrice_**|double|
+|**_buyQty_**|long |
+|**_sellPrice_**|double |
+|**_sellQty_**|long |
+|**_open_**|double |
+|**_high_**|double |
+|**_low_**|double |
+|**_close_**|double |
+
