@@ -17,3 +17,4 @@ For the map which has to be passed as argument, the Keys of the <key,value> pair
 where periodicty must be from **_`{Constants.PERIODICITY_TICK,Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR,Constants.PERIODICITY_DAY,Constants.PERIODICITY_WEEK,Constants.PERIODICITY_MONTH}`_** .<br/>
 2.**<Constants.PERIOD_KEY,period>**<br/>
 where period must be from **_`{"1","2","3",....}`_**.<br/>
+This is an optional parameter. The default value is `"1"`. This is an optional parameter which can be applied to the periodicities **_`{Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR,Constants.PERIODICITY_DAY}`_**.
