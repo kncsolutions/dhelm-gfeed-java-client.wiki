@@ -37,6 +37,7 @@ HistoricalDataResponse hist=gc.getHistoricalData("NSE", "SBIN", ophist);
 System.out.println(hist.historicalData.get(0).toString());
 
 ```
+_**[NB: To get tick level response use `ophist.put(Constants.PERIODICTY_KEY, Constants.PERIODICITY_TICK);`]**_
 ### The response structure
 The `getHistoricalData(...)` returns `_**HistoricalDataResponse`**_. It contains the following information:<br/>
 1. _**`HistoricalDataRequest request`**_
@@ -77,4 +78,6 @@ System.out.println(
 ```
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.HISTORY_OHLC_RESULT_TYPE. `
+For a valid response the message must be equal to <br/>
+- `Constants.HISTORY_TICK_RESULT_TYPE` in case of tick.
+- `Constants.HISTORY_OHLC_RESULT_TYPE` otherwise.
