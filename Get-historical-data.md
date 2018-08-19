@@ -37,3 +37,5 @@ HistoricalDataResponse hist=gc.getHistoricalData("NSE", "SBIN", ophist);
 System.out.println(hist.historicalData.get(0).toString());
 
 ```
+### The response structure
+The `getHistoricalData(...)` returns `_**HistoricalDataResponse`**_. It contains the following information:<br/>
