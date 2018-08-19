@@ -10,3 +10,10 @@ public HistoricalDataResponse getHistoricalData(String exchange,
 **The necessary parameters:**<br/>
 - _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
 - _**`instrumentIdentifier`**_ : You have to pass the identifier for the instrument as a parameter. The identifier you can find by calling the [getAllInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange) or [getSearchedInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Search-instruments-with-keyword) methods.<br/>
+- _**`params`**_ : <br/>
+For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
+<u><b>The list of supported <key,value> pairs:</b></u><br>
+1. **<Constants.PERIODICITY_KEY,periodicity>**<br/>
+where periodicty must be from **_`{Constants.PERIODICITY_TICK,Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR,Constants.PERIODICITY_DAY,Constants.PERIODICITY_WEEK,Constants.PERIODICITY_MONTH}`_** .<br/>
+2.**<Constants.PERIOD_KEY,period>**<br/>
+where period must be from **_`{"1","2","3",....}`_**.<br/>
