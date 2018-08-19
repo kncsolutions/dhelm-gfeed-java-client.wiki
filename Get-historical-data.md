@@ -77,4 +77,4 @@ System.out.println(
 ```
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to Constants.HISTORY_OHLC_RESULT_TYPE. 
+For a valid response the message must be equal to `Constants.HISTORY_OHLC_RESULT_TYPE. `
