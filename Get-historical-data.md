@@ -22,3 +22,6 @@ This is an optional parameter. The default value is `"1"`. This is an optional p
 where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
 4. **<Constants.TO_KEY,to>**<br/>
 where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
+5. **<Constants.MAX_KEY,max>**<br/>
+This is also optional,where the value of max must be from **_`{"0","1","2","3",....}`_**.<br/>
+It indicates the number of records to be fetched. Default value is "0", which implies that all the available records must be fetched.<br/> 
