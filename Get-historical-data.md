@@ -15,13 +15,13 @@ For the map which has to be passed as argument, the Keys of the <key,value> pair
 <u><b>The list of supported <key,value> pairs:</b></u><br>
 1. **<Constants.PERIODICITY_KEY,periodicity>**<br/>
 where periodicty must be from **_`{Constants.PERIODICITY_TICK,Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR,Constants.PERIODICITY_DAY,Constants.PERIODICITY_WEEK,Constants.PERIODICITY_MONTH}`_** .<br/>
-2. **<Constants.PERIOD_KEY,period>**<br/>
+2. **<Constants.FROM_KEY,from>**<br/>
+where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
+3. **<Constants.TO_KEY,to>**<br/>
+where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
+4. **<Constants.PERIOD_KEY,period>**<br/>
 where period must be from **_`{"1","2","3",....}`_**.<br/>
 This is an optional parameter. The default value is `"1"`. This is an optional parameter which can be applied to the periodicities **_`{Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR,Constants.PERIODICITY_DAY}`_**.<br/>
-3. **<Constants.FROM_KEY,from>**<br/>
-where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
-4. **<Constants.TO_KEY,to>**<br/>
-where the value of from must be in the format _**yyyy-MM-dd**_ or _**yyyy-MM-dd'T'HH:mm:ss**_.<br/>
 5. **<Constants.MAX_KEY,max>**<br/>
 This is also optional,where the value of max must be from **_`{"0","1","2","3",....}`_**.<br/>
 It indicates the number of records to be fetched. Default value is "0", which implies that all the available records must be fetched.<br/> 
