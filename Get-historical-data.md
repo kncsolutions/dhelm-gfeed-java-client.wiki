@@ -29,4 +29,11 @@ It indicates the number of records to be fetched. Default value is "0", which im
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
+Map<String,String> ophist=new HashMap<String,String>();
+ophist.put(Constants.PERIODICTY_KEY, Constants.PERIODICITY_DAY);
+ophist.put(Constants.FROM_KEY, "2017-06-04");
+ophist.put(Constants.TO_KEY, "2018-08-04");
+HistoricalDataResponse hist=gc.getHistoricalData("NSE", "SBIN", ophist);
+System.out.println(hist.historicalData.get(0).toString());
+
 ```
