@@ -87,7 +87,7 @@ public ExpiryDateResponse getExpiryDates(String exchange) {
 ```
 **The necessary parameter:**<br/>
 - _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/><br/>
-** To get the product filtered by instrument type:
+** To get the filtered expiry dates:
 ```java
 public ExpiryDateResponse getExpiryDates(String exchange,Map<String,String> optionalParams) {
 ....
@@ -103,7 +103,7 @@ The value of _**instrumentType**_  must be from the list of instrumentTypes whic
 **<Constants.PRODUCT_TYPE_KEY,_**product**_>**<br/>
 The value of _**product**_  must be from the list of products which you can get by calling the [getProducts(..)](#get-products) method.<br/>
 
->_**Example(B)**_
+>_**Example(C)**_
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
