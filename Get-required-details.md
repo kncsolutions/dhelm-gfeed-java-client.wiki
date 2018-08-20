@@ -7,3 +7,12 @@ public InstrumentTypesResponse getInstumentTypes(String exchange) {
 ......
 }
 ```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
+>_**Example(A)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+InstrumentTypesResponse response=gc.getInstumentTypes("NFO");
+System.out.println(response.instrumentTypes.get(0).instrumentType);
+```
