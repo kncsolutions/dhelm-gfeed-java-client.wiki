@@ -33,7 +33,8 @@ It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the 
 | **_instrumentType_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.
+For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.<br/>
+[[Go to Top]](#table-of-contents)
 ## Get Products
 To get the products for an exchange(e.g NIFTY) use the following methods:<br/>
 ** To get all the products:
@@ -81,7 +82,8 @@ It is the collection of items of _**`Products`**_ type. Each item in the collect
 | **_product_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.PRODUCT_RESULT_MESSAGE`.
+For a valid response the message must be equal to `Constants.PRODUCT_RESULT_MESSAGE`.<br/>
+[[Go to Top]](#table-of-contents)
 ## Get Expiry Dates
 To get the expiry dates for different products of an exchange use the following methods:<br/>
 ** To get the expiry dates of all the products:
@@ -132,7 +134,8 @@ It is the collection of items of _**`ExpiryDate`**_ type. Each item in the colle
 | **_expirydate_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.EXPIRY_DATE_RESULT_MESSAGE`.
+For a valid response the message must be equal to `Constants.EXPIRY_DATE_RESULT_MESSAGE`.<br/>
+[[Go to Top]](#table-of-contents)
 ## Get Option Types
 To get the option types available use the following methods:<br/>
 ** To get all the option types for an exchange:
@@ -188,7 +191,8 @@ It is the collection of items of _**`OptionType`**_ type. Each item in the colle
 | **_type_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.OPTION_TYPE_RESULT_MESSAGE`.
+For a valid response the message must be equal to `Constants.OPTION_TYPE_RESULT_MESSAGE`.<br/>
+[[Go to Top]](#table-of-contents)
 ## Get Strike Prices
 To get all the strike prices use the following methods:<br/>
 ** To get all the option types for an exchange:
@@ -250,4 +254,5 @@ It is the collection of items of _**`StrikePrice`**_ type. Each item in the coll
 | **_strikeprice_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.STRIKE_PRICES_RESULT_MESSAGE`.
+For a valid response the message must be equal to `Constants.STRIKE_PRICES_RESULT_MESSAGE`.<br/>
+[[Go to Top]](#table-of-contents)
