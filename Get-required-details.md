@@ -76,3 +76,54 @@ It is the collection of items of _**`Products`**_ type. Each item in the collect
 
 3. _**`String message`**_<br/>
 For a valid response the message must be equal to `Constants.PRODUCT_RESULT_MESSAGE`.
+## Get Expiry Dates
+To get the expiry dates for different products of an exchange use the following methods:<br/>
+** To get the expiry dates of all the products:
+```java
+public ExpiryDateResponse getExpiryDates(String exchange) {
+.................
+}
+
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/><br/>
+** To get the product filtered by instrument type:
+```java
+public ExpiryDateResponse getExpiryDates(String exchange,Map<String,String> optionalParams) {
+....
+}
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
+- _**`optionalParams`**_ : <br/>
+For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
+<u><b>The list of supported <key,value> pair:</b></u><br>
+**<Constants.INSTRUMENT_TYPE_KEY,_**instrumentType**_>**<br/>
+The value of _**instrumentType**_  must be from the list of instrumentTypes which you can get by calling the [getInstrumentTypes(..)](#get-instrument-types) method.<br/>
+**<Constants.PRODUCT_TYPE_KEY,_**product**_>**<br/>
+The value of _**product**_  must be from the list of products which you can get by calling the [getProducts(..)](#get-products) method.<br/>
+
+>_**Example(B)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+ExpiryDateResponse response1=gc.getExpiryDates("NFO");
+System.out.println(response2.dates.get(0).expirydate);
+..................................................
+Map<String,String> op=new HashMap<String,String>();
+op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
+ProductResponse response2=gc.getProducts("NFO",op);
+System.out.println(response2.dates.get(0).expirydate);
+```
+### The response structure
+The `getExpiryDates(...)` methods returns _**`ExpiryDateResponse`**_. It contains the following information:
+1. _**`ExpiryDateRequest request`**_<br/>
+2. _**`List<ExpiryDate> dates`**_<br/>
+It is the collection of items of _**`ExpiryDate`**_ type. Each item in the collection may contain the following fields.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_expirydate_** |String |
+
+3. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.EXPIRY_DATE_RESULT_MESSAGE`.
