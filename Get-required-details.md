@@ -28,7 +28,7 @@ It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the 
 
 3. _**`String message`**_<br/>
 For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.
-## 2. Get Products
+## Get Products
 To get the products for an exchange(e.g NIFTY) use the following methods:<br/>
 ** To get all the products:
 ```java
@@ -56,10 +56,22 @@ The value of _**instrumentType**_  must be from the list of exchanges which you 
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
-ProductResponse response1=gc.getInstumentTypes("NFO");
+ProductResponse response1=gc.getProducts("NFO");
 System.out.println(response1.products.get(0).product);
 ..................................................
 Map<String,String> op=new HashMap<String,String>();
 op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
-ProductResponse response2=gc.getInstumentTypes("NFO",op);
+ProductResponse response2=gc.getProducts("NFO",op);
 System.out.println(response2.products.get(0).product);
+### The response structure
+The `getProducts(...)` methods returns _**`ProductResponse`**_. It contains the following information:
+1. _**` ProductRequest request`**_<br/>
+2. _**`List<Products> products`**_<br/>
+It is the collection of items of _**`Products`**_ type. Each item in the collection may contain the following fields.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_product_** |String |
+
+3. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.PRODUCT_RESULT_MESSAGE`.
