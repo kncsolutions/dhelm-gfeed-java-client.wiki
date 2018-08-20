@@ -1,6 +1,6 @@
 To extract  data in filtered way, certain details are necessary. E.g. to extract the listed instruments for an exchange in a filtered way, you have to pass certain [optional parameters](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange#get-filtered-list-of-instruments).<br/>
 In this section, the guidelines to extract the valid values for optional parameters is described.<br/>
-## Get Instrument Types
+## 1. Get Instrument Types
 The instruments listed in an exchange might have **instrument type ** associated with it.E.g. _**OPTIDX, FUTIDX**_. To get the list of valid instrument types call the following method:
 ```java
 public InstrumentTypesResponse getInstumentTypes(String exchange) {
@@ -28,3 +28,6 @@ It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the 
 
 3. _**`String message`**_<br/>
 For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.
+## 2. Get Products
+To get the products for an exchange(e.g NIFTY) use the following methods:<br/>
+
