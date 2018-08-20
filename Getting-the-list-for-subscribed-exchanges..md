@@ -1,13 +1,26 @@
 To get the list of subscribed exchanges, you have to call the following method:<br/>
-**`public ExchangeList getSubscribedExchanges() {`**<br/>
-**`...................`**<br/>
-**`}`**<br/>
-
+```java
+public ExchangeList getSubscribedExchanges() {
+...................
+}
+```
 Upon successful execution of this function, you will get the list of subscribed exchanges in formatted way.
-One example usage for the method:<br/>
-**`ExchangeList l=gc.getSubscribedExchanges();`**<br/>
- **`for(int i=0;i<l.exchanges.size();i++) {`**<br/>
-        **`System.out.println(l.exchanges.get(i).exchange);`**<br/>
-     **` }`**<br/>
+>_**Example**_<br/>
+```java
+ExchangeList l=gc.getSubscribedExchanges();
+for(int i=0;i<l.exchanges.size();i++) {
+        System.out.println(l.exchanges.get(i).exchange);
+     }
+}
+```
 The values in the extracted list of exchanges<b>(in the above example  l.exchanges)</b> will be required to make calls to the api to get other data.<br/>
-For more information on the structure of the output, see the model class description for **`ExchangeList`** and **`Exchange`**.
+### Response Structure
+The `getSubscribedExchanges()` method returns `ExchangeList`. It consists of the following information:
+1. _**`List<Exchange> exchanges`**_<br/>
+Each item in this collection contains the following information:<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_exchange_** |String |
+2. _**`String message`**_<br/> 
+For a valid response the message must be equal to `Constants.EXCHANGE_RESULT_MESSAGE`.<br/>
