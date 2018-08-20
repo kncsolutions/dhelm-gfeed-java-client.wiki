@@ -1,6 +1,6 @@
 To extract  data in filtered way, certain details are necessary. E.g. to extract the listed instruments for an exchange in a filtered way, you have to pass certain [optional parameters](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange#get-filtered-list-of-instruments).<br/>
 In this section, the guidelines to extract the valid values for optional parameters is described.<br/>
-## 1. Get Instrument Types
+## Get Instrument Types
 The instruments listed in an exchange might have **instrument type ** associated with it.E.g. _**OPTIDX, FUTIDX**_. To get the list of valid instrument types call the following method:
 ```java
 public InstrumentTypesResponse getInstumentTypes(String exchange) {
@@ -30,15 +30,15 @@ It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the 
 For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.
 ## 2. Get Products
 To get the products for an exchange(e.g NIFTY) use the following methods:<br/>
-- To get all the products:
+** To get all the products:
 ```java
 public ProductResponse getProducts(String exchange) {
 ..............
 }
 ```
 **The necessary parameter:**<br/>
-- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
-- To get the product filtered by instrument type:
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/><br/>
+** To get the product filtered by instrument type:
 ```java
 public ProductResponse getProducts(String exchange,Map<String,String> optionalParams) {
 ....
@@ -50,3 +50,4 @@ public ProductResponse getProducts(String exchange,Map<String,String> optionalPa
 For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
 <u><b>The list of supported <key,value> pair:</b></u><br>
 **<Constants.INSTRUMENT_TYPE_KEY,_**instrumentType**_>**<br/>
+The value of _**instrumentType**_  must be from the list of exchanges which you can get by calling the [getInstrumentType(..)](#get-instrument-types) method.
