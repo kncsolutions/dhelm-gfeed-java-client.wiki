@@ -16,3 +16,8 @@ GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 InstrumentTypesResponse response=gc.getInstumentTypes("NFO");
 System.out.println(response.instrumentTypes.get(0).instrumentType);
 ```
+### The response structure
+The `getInstumentTypes(<exchange>)` method returns _**`InstrumentTypesResponse`**_. It contains the following information:
+1. _**`InstrumentTypeRequest instrumentsTypeRequest`**_<br/>
+2. _**`List<InstrumentTypes> instrumentTypes`**_<br/>
+3. _**`String message`**_<br/>
