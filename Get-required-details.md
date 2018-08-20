@@ -50,4 +50,14 @@ public ProductResponse getProducts(String exchange,Map<String,String> optionalPa
 For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
 <u><b>The list of supported <key,value> pair:</b></u><br>
 **<Constants.INSTRUMENT_TYPE_KEY,_**instrumentType**_>**<br/>
-The value of _**instrumentType**_  must be from the list of exchanges which you can get by calling the [getInstrumentType(..)](#get-instrument-types) method.
+The value of _**instrumentType**_  must be from the list of exchanges which you can get by calling the [getInstrumentTypes(..)](#get-instrument-types) method.<br/>
+
+>_**Example(B)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+ProductResponse response1=gc.getInstumentTypes("NFO");
+Map<String,String> op=new HashMap<String,String>();
+op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
+ProductResponse response2=gc.getInstumentTypes("NFO",op);
+System.out.println(response1.instrumentTypes.get(0).instrumentType);
