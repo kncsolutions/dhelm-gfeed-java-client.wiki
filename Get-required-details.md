@@ -27,4 +27,4 @@ It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the 
 | **_instrumentType_** |String |
 
 3. _**`String message`**_<br/>
-For a valid response the message must be equal to `Constants.HISTORY_TICK_RESULT_TYPE`INSTRUMENT_TYPES_RESULT_MESSAGE
+For a valid response the message must be equal to `Constants.INSTRUMENT_TYPES_RESULT_MESSAGE`.
