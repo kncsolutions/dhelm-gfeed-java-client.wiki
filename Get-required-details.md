@@ -166,7 +166,7 @@ The value of _**product**_  must be from the list of products which you can get 
 **<Constants.EXPIRY_DATE_KEY,_**expirydate**_>**<br/>
 The value of _**expirydate**_  must be from the list of expirydates which you can get by calling the [getExpiryDates(..)](#get-expiry-dates) method.<br/>
 
->_**Example(B)**_
+>_**Example(D)**_
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
@@ -228,7 +228,7 @@ The value of _**expirydate**_  must be from the list of expirydates which you ca
 The value of _**optiontype**_  must be from the list of option types which you can get by calling the [getOptionTypes(..)](#get-option-types) method.<br/>
 
 
->_**Example(B)**_
+>_**Example(E)**_
 ```java
 GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
 ...................................................
