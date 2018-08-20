@@ -183,3 +183,65 @@ It is the collection of items of _**`OptionType`**_ type. Each item in the colle
 
 3. _**`String message`**_<br/>
 For a valid response the message must be equal to `Constants.OPTION_TYPE_RESULT_MESSAGE`.
+## Get Strike Prices
+To get all the strike prices use the following methods:<br/>
+** To get all the option types for an exchange:
+```java
+public StrikePriceResponse getStrikePrices(String exchange) {
+..............................
+}
+
+
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/><br/>
+** To get the  filtered option types:
+```java
+public StrikePriceResponse getStrikePrices(String exchange,Map<String,String> optionalParams) {
+	...................
+}
+
+
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
+- _**`optionalParams`**_ : <br/>
+For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
+<u><b>The list of supported <key,value> pair:</b></u><br>
+**<Constants.INSTRUMENT_TYPE_KEY,_**instrumentType**_>**<br/>
+The value of _**instrumentType**_  must be from the list of instrumentTypes which you can get by calling the [getInstrumentTypes(..)](#get-instrument-types) method.<br/>
+**<Constants.PRODUCT_TYPE_KEY,_**product**_>**<br/>
+The value of _**product**_  must be from the list of products which you can get by calling the [getProducts(..)](#get-products) method.<br/>
+**<Constants.EXPIRY_DATE_KEY,_**expirydate**_>**<br/>
+The value of _**expirydate**_  must be from the list of expirydates which you can get by calling the [getExpiryDates(..)](#get-expiry-dates) method.<br/>
+**<Constants.OPTION_TYPE_KEY,_**optiontype**_>**<br/>
+The value of _**optiontype**_  must be from the list of option types which you can get by calling the [getOptionTypes(..)](#get-option-types) method.<br/>
+
+
+>_**Example(B)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+StrikePriceResponse response1=gc.getStrikePrices("NFO");
+System.out.println(response1.prices.get(0).strikeprice);
+..................................................
+Map<String,String> op=new HashMap<String,String>();
+op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
+op.put(Constants.PRODUCT_KEY,"BANKNIFTY");
+op.put(Constants.EXPIRY_DATE_KEY,"30AUG2018");
+op.put(Constants.OPTION_TYPE_KEY,"CE");
+StrikePriceResponse response2=gc.getStrikePrices("NFO",op);
+System.out.println(response1.prices.get(0).strikeprice);
+```
+### The response structure
+The `getStrikePrices(...)` methods returns _**`StrikePriceResponse`**_. It contains the following information:
+1. _**`StrikePriceRequest request`**_<br/>
+2. _**`List<StrikePrice> prices`**_<br/>
+It is the collection of items of _**`StrikePrice`**_ type. Each item in the collection may contain the following fields.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_strikeprice_** |String |
+
+3. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.STRIKE_PRICES_RESULT_MESSAGE`.
