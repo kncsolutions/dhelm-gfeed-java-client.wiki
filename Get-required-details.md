@@ -127,3 +127,59 @@ It is the collection of items of _**`ExpiryDate`**_ type. Each item in the colle
 
 3. _**`String message`**_<br/>
 For a valid response the message must be equal to `Constants.EXPIRY_DATE_RESULT_MESSAGE`.
+## Get Option Types
+To get the option types available use the following methods:<br/>
+** To get all the option types for an exchange:
+```java
+public OptionTypeResponse getOptionTypes(String exchange) {
+...........................
+}
+
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/><br/>
+** To get the  filtered option types:
+```java
+public OptionTypeResponse getOptionTypes(String exchange,Map<String,String> optionalParams) {
+	..................
+}
+
+```
+**The necessary parameter:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
+- _**`optionalParams`**_ : <br/>
+For the map which has to be passed as argument, the Keys of the <key,value> pairs are constants and predefined. <br/>
+<u><b>The list of supported <key,value> pair:</b></u><br>
+**<Constants.INSTRUMENT_TYPE_KEY,_**instrumentType**_>**<br/>
+The value of _**instrumentType**_  must be from the list of instrumentTypes which you can get by calling the [getInstrumentTypes(..)](#get-instrument-types) method.<br/>
+**<Constants.PRODUCT_TYPE_KEY,_**product**_>**<br/>
+The value of _**product**_  must be from the list of products which you can get by calling the [getProducts(..)](#get-products) method.<br/>
+**<Constants.EXPIRY_DATE_KEY,_**expirydate**_>**<br/>
+The value of _**expirydate**_  must be from the list of expirydates which you can get by calling the [getExpiryDates(..)](#get-expiry-dates) method.<br/>
+
+>_**Example(B)**_
+```java
+GfeedClient gc=new GfeedClient("WEB_SOCKET_ENDPOINT_URL","API_KEY");
+...................................................
+OptionTypeResponse response1=gc.getOptionTypes("NFO");
+System.out.println(response1.optionType.get(0).type);
+..................................................
+Map<String,String> op=new HashMap<String,String>();
+op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
+op.put(Constants.PRODUCT_KEY,"BANKNIFTY");
+op.put(Constants.EXPIRY_DATE_KEY,"30AUG2018");
+OptionTypeResponse response2=gc.getOptionTypes("NFO",op);
+System.out.println(response1.optionType.get(0).type);
+```
+### The response structure
+The `getOptionTypes(...)` methods returns _**`OptionTypeResponse`**_. It contains the following information:
+1. _**`OptionTypeRequest request`**_<br/>
+2. _**`List<OptionType> optionType`**_<br/>
+It is the collection of items of _**`OptionType`**_ type. Each item in the collection may contain the following fields.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_type_** |String |
+
+3. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.OPTION_TYPE_RESULT_MESSAGE`.
