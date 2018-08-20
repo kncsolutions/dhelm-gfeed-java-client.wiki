@@ -63,6 +63,7 @@ Map<String,String> op=new HashMap<String,String>();
 op.put(Constants.INSTRUMENT_TYPE_KEY,"FUTIDX");
 ProductResponse response2=gc.getProducts("NFO",op);
 System.out.println(response2.products.get(0).product);
+```
 ### The response structure
 The `getProducts(...)` methods returns _**`ProductResponse`**_. It contains the following information:
 1. _**` ProductRequest request`**_<br/>
