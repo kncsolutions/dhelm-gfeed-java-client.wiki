@@ -3,4 +3,7 @@ In this section, the guidelines to extract the valid values for optional paramet
 ## Get Instrument Types
 The instruments listed in an exchange might have **instrument type ** associated with it.E.g. _**OPTIDX, FUTIDX**_. To get the list of valid instrument types call the following method:
 ```java
+public InstrumentTypesResponse getInstumentTypes(String exchange) {
+......
+}
 ```
