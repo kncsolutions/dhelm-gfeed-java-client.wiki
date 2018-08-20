@@ -20,4 +20,11 @@ System.out.println(response.instrumentTypes.get(0).instrumentType);
 The `getInstumentTypes(<exchange>)` method returns _**`InstrumentTypesResponse`**_. It contains the following information:
 1. _**`InstrumentTypeRequest instrumentsTypeRequest`**_<br/>
 2. _**`List<InstrumentTypes> instrumentTypes`**_<br/>
+It is the collection of items of _**`InstrumentTypes`**_ type. Each item in the collection may contain the following fields.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_instrumentType_** |String |
+
 3. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.HISTORY_TICK_RESULT_TYPE`INSTRUMENT_TYPES_RESULT_MESSAGE
