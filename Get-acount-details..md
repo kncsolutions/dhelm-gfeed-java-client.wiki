@@ -34,6 +34,17 @@ Following information can be found from this field:<br/>
 
 
 2. _**`List<UserAllowedExchanges> userAllowedExchanges`**_<br/>
+This collection contains allowed exchanges and their limitations. Each `UserAllowedExchanges` element contains the following information:<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_allowedInstruments_** |int |
+| **_delay_** |long |
+| **_exchange_** |String |
+>Example:
+>`System.out.println(profile.userAllowedExchanges.get(0).exchange()`);
+
+
 3. _**`List<UserAllowedFunctions> userAllowedFunctions`**_<br/>
 4. _**` UserHistoryLimitation userHistoryLimitation`**_<br/>
 5. _**`String message`**_<br/>
