@@ -32,3 +32,19 @@ Map<String,Boolean> op=new HashMap<String,Boolean>();
 op.put(Constants.UNSUBSCRIBE_KEY,true);
 gc.getRealTimeSnapshotData("NSE","SBIN",Constants.PERIODICITY_MINUTE,op);
 ```
+### The response structure
+The getRealTimeSnapshotData(...) method returns `SubscribeSnapshotResponse`. It contains the following information.<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+|  **_exchange_**  | String |
+|  **_instrumentIdentifier_**   | String |
+|  **_periodicity_**   | String |
+|  **_lastTradeTime_**   | long |
+|  **_tradedQty_**   | int |
+|  **_close_**   | double |
+|  **_high_**   | double |
+|  **_low_**   | double |
+|  **_open_**   | double |
+|  **_openInterest_**  | double |
+| **_message_** | String |
