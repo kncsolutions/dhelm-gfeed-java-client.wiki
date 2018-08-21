@@ -58,6 +58,7 @@ This collection contains the available functions their enabled/disabled  status 
 >`System.out.println(profile.userAllowedFunctions.get(0).isEnabled`);
 
 4. _**` UserHistoryLimitation userHistoryLimitation`**_<br/>
+Information about historical data access limitation can be found here. The fields are:<br/>
 
 | Variable Name | Type |
 |:---:|:---:|
@@ -87,5 +88,6 @@ This collection contains the available functions their enabled/disabled  status 
 |**_isMinute_30Enabled_**|boolean|
 |**_maxTicks_**|int|
 
-
+>Example:<br/>
+>`System.out.println(profile.userHistoryLimitation.isDayEnabled`);
 5. _**`String message`**_<br/>
