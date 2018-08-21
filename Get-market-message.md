@@ -32,3 +32,6 @@ The `serverUnixTimeStamp` returns the server time in unixtimestamp. To get the t
 >`System.out.println(reponse.marketMessage.get(0).marketType);`<br/>
 
 **[NB: For a valid response the value for _messageType_ will always be equal to `Constants. MARKET_MESSAGES_ITEM_RESULT_MESSAGE` .]**
+
+3. `**String message**`<br/>
+For a validresponse  _**message**_ equals to `Constants.MARKET_MESSAGES_RESULT_MESSAGE`.
