@@ -41,7 +41,7 @@ This collection contains allowed exchanges and their limitations. Each `UserAllo
 | **_allowedInstruments_** |int |
 | **_delay_** |long |
 | **_exchange_** |String |
->Example:
+>Example:<br/>
 >`System.out.println(profile.userAllowedExchanges.get(0).exchange`);
 
 
@@ -53,9 +53,39 @@ This collection contains the available functions their enabled/disabled  status 
 | **_functionName_** |String |
 | **_isEnabled_** |boolean |
 
->Example:
+>Example:<br/>
 >`System.out.println(profile.userAllowedFunctions.get(0).functionName`);
 >`System.out.println(profile.userAllowedFunctions.get(0).isEnabled`);
 
 4. _**` UserHistoryLimitation userHistoryLimitation`**_<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_isTickEnabled_**|boolean|
+| **_isDayEnabled_**|boolean|
+| **_isWeekEnabled_**|boolean|
+|**_isMonthEnabled_**|boolean|
+|**_maxEOD_**|int|
+|**_maxIntraday_**|int|
+|**_isHour_1Enabled_**|boolean|
+|**_isHour_2Enabled_**|boolean|
+|**_isHour_3Enabled_**|boolean|
+|**_isHour_4Enabled_**|boolean|
+|**_isHour_6Enabled_**|boolean|
+|**_isHour_8Enabled_**|boolean|
+|**_isHour_12Enabled_**|boolean|
+|**_isMinute_1Enabled_**|boolean|
+|**_isMinute_2Enabled_**|boolean|
+|**_isMinute_3Enabled_**|boolean|
+|**_isMinute_4Enabled_**|boolean|
+|**_isMinute_5Enabled_**|boolean|
+|**_isMinute_6Enabled_**|boolean|
+|**_isMinute_10Enabled_**|boolean|
+|**_isMinute_12Enabled_**|boolean|
+|**_isMinute_15Enabled_**|boolean|
+|**_isMinute_20Enabled_**|boolean|
+|**_isMinute_30Enabled_**|boolean|
+|**_maxTicks_**|int|
+
+
 5. _**`String message`**_<br/>
