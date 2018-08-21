@@ -42,9 +42,20 @@ This collection contains allowed exchanges and their limitations. Each `UserAllo
 | **_delay_** |long |
 | **_exchange_** |String |
 >Example:
->`System.out.println(profile.userAllowedExchanges.get(0).exchange()`);
+>`System.out.println(profile.userAllowedExchanges.get(0).exchange`);
 
 
 3. _**`List<UserAllowedFunctions> userAllowedFunctions`**_<br/>
+This collection contains the available functions their enabled/disabled  status  as per subscription. Each `UserAllowedFunctions` element contains the following information.
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_functionName_** |String |
+| **_isEnabled_** |boolean |
+
+>Example:
+>`System.out.println(profile.userAllowedFunctions.get(0).functionName`);
+>`System.out.println(profile.userAllowedFunctions.get(0).isEnabled`);
+
 4. _**` UserHistoryLimitation userHistoryLimitation`**_<br/>
 5. _**`String message`**_<br/>
