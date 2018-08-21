@@ -14,6 +14,25 @@ System.out.println(profile.userGeneralParams.toString());
 ### The response structure
 The `getUserProfile()` method returns `UserProfile`. It contains the following information:<br/>
 1. _**`UserGeneralParams userGeneralParams`**_<br/>
+Following information can be found from this field:<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+| **_allowedBandwidthPerHour_** |double |
+| **_allowedBandwidthPerMonth_** |double |
+| **_allowedCallsPerHour_** |int |
+| **_allowedCallsPerMonth_** |int |
+| **_expireon_** |long |
+| **_isEnabled_** |boolean |
+
+>_**Example**_<br/>
+>`System.out.println(profile.userGeneralParams.isEnabled);`<br/>
+[NB: The _**expireon**_  field provides the expiration date in unixtimestamp. To get the expiration date in human readable format use the `getExpirationDate()` method.
+>Example:
+>`System.out.println(profile.userGeneralParams.getExpirationDate()`);
+]
+
+
 2. _**`List<UserAllowedExchanges> userAllowedExchanges`**_<br/>
 3. _**`List<UserAllowedFunctions> userAllowedFunctions`**_<br/>
 4. _**` UserHistoryLimitation userHistoryLimitation`**_<br/>
