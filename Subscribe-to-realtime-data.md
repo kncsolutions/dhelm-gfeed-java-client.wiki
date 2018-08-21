@@ -29,3 +29,55 @@ Map<String,Boolean> op=new HashMap<String,Boolean>();
 op.put(Constants.UNSUBSCRIBE_KEY,true);
 gc.getRealTimeData("NSE","SBIN",op);
 ```
+
+### The response structure
+The getRealTimeData(...) method returns `SubscribeRealTimeResponse`. It contains the following information.<br/>
+
+| Variable Name | Type |
+|:---:|:---:|
+|  **_exchange_**  | String |
+|  **_instrumentIdentifier_**   | String |
+|  **_lastTradeTime_**   | long |
+|  **_serverTime_**   | long |
+|  **_averageTradedPrice_**   | double |
+|  **_buyprice_**   | double |
+|  **_buyQty_**   | int |
+|  **_close_**   | double |
+|  **_high_**   | double |
+|  **_low_**   | double |
+|  **_ltp_**   | double |
+|  **_lastTradedQty_**   | int |
+|  **_open_**   | double |
+|  **_openInterest_**  | double |
+|  **_quotationLot_**  | int |
+|  **_sellPrice_**  | double |
+|  **_sellQty_**   | int |
+|  **_totalQtyTraded_**   | long |
+|  **_value_**   | double |
+|  **_preOpen_** | boolean |
+| **_message_** | String |
+
+>**_Example_**<br/>
+To print the last traded price of the instrument from the `reponse` in the above example use the following code:
+```java
+System.out.println(reponse.ltp);
+```
+_**[NB:]**_<br/>
+- For a valid response the _**message**_ equals to `Constants.REAL_TIME_RESULT_MESSAGE`.<br/>
+- The  **_lastTradeTime_**  and   **_serverTime_** is returned in unix timestamp.<br/>
+To get the time in human readable format two methods are there.<br/>
+```java
+public String getLastTradedTime() {
+......
+}
+public String getserverTime() {
+........
+}
+
+```
+This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
+>_**Example**_<br/>
+```java
+System.out.println(response.getLastTradedTime());
+System.out.println(response.getserverTime());
+```
