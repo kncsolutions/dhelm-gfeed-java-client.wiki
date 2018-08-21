@@ -91,3 +91,4 @@ Information about historical data access limitation can be found here. The field
 >Example:<br/>
 >`System.out.println(profile.userHistoryLimitation.isDayEnabled`);
 5. _**`String message`**_<br/>
+For a valid response the message must be equal to `Constants.USER_PROFILE_LIMITATION_MESSAGE`.
