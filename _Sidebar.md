@@ -8,3 +8,4 @@
 8. [Get historical data](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-historical-data)
 9. [Get required details](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-required-details#table-of-contents)
 10. [Get account details](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-account-details)
+11. [Get market message](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-market-message)
