@@ -16,5 +16,15 @@ public SubscribeRealTimeResponse getRealTimeData(String exchange,String instrume
 - _**`instrumentIdentifier`**_ : You have to pass the identifier for the instrument as a parameter. The identifier you can find by calling the [getAllInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange) or [getSearchedInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Search-instruments-with-keyword) methods.<br/>
 In the second variant there is an optional parameter.<br/>
 - _**`optionalParams`**_ : The _**<Key,value>**_ pair is <`Constants.UNSUBSCRIBE_KEY`,_**value**_><br/>
-where value is either_** true**_ of _**false**_.
-To unsubscribe use the _**true**_ value.
+where value is either_**true**_ or _**false**_.
+To unsubscribe use the _**true**_ value.<br/>
+>_**Example**_<br>
+```java
+GfeedClient gc=new GfeedClient("WEB SOCKET ENDPOINT URL","API KEY");
+...................................................
+SubscribeRealTimeResponse reponse = gc.getRealTimeData("NSE","SBIN");
+System.out.println(response.ltp);
+Map<String,Boolean> op=new HashMap<String,Boolean>();
+op.put(Constants.UNSUBSCRIBE_KEY,true);
+gc.getRealTimeData("NSE","SBIN",op);
+```java
