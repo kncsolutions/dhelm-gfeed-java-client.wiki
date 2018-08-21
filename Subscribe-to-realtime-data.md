@@ -23,8 +23,9 @@ To unsubscribe use the _**true**_ value.<br/>
 GfeedClient gc=new GfeedClient("WEB SOCKET ENDPOINT URL","API KEY");
 ...................................................
 SubscribeRealTimeResponse reponse = gc.getRealTimeData("NSE","SBIN");
-System.out.println(response.ltp);
+System.out.println(response.toString);
+.........................
 Map<String,Boolean> op=new HashMap<String,Boolean>();
 op.put(Constants.UNSUBSCRIBE_KEY,true);
 gc.getRealTimeData("NSE","SBIN",op);
-```java
+```
