@@ -48,3 +48,23 @@ The getRealTimeSnapshotData(...) method returns `SubscribeSnapshotResponse`. It 
 |  **_open_**   | double |
 |  **_openInterest_**  | double |
 | **_message_** | String |
+
+>**_Example_**<br/>
+To print the last traded quantity of the instrument from the `reponse` in the above example use the following code:
+```java
+System.out.println(reponse.tradedQty);
+```
+_**[NB:]**_<br/>
+- For a valid response the _**message**_ equals to `Constants.REAL_TIME_SNAPSHOT_RESULT_MESSAGE`.<br/>
+- The  **_lastTradeTime_**  is returned in unix timestamp.<br/>
+To get the time in human readable format use the following method.<br/>
+```java
+public String getLastTradedTime() {
+......
+}
+```
+This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
+>_**Example**_<br/>
+```java
+System.out.println(response.getLastTradedTime());
+```
