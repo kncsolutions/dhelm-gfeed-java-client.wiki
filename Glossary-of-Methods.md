@@ -4,7 +4,7 @@ Here you can find the list of methods and their  functions:<br/>
 2. [getAllInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange)
 - to get the list of instruments.
 3. [getSearchedInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Search-instruments-with-keyword)
--to search instruments using keywords.
+- to search instruments using keywords.
 4. [getLastQuote](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-Last-Quote)
 - to get the last quote of one or more instruments.
 5. [getQutoteSnapshot(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-snapshot-data)
