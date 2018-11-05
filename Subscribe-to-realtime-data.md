@@ -105,4 +105,6 @@ In the second variant there is an optional parameter.<br/>
 - _**`optionalParams`**_ : The _**<Key,value>**_ pair is <`Constants.UNSUBSCRIBE_KEY`,_**value**_><br/>
 where value is either_**true**_ or _**false**_.
 To unsubscribe use the _**true**_ value.<br/>
--_**`onRealtimeDataArrival`**_ : The callback for real time data message arrival.
+- _**`onRealtimeDataArrival`**_ : The callback for real time data message arrival.
+
+>**_Example_**<br/>
