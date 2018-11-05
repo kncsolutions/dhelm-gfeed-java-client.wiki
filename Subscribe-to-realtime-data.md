@@ -108,3 +108,18 @@ To unsubscribe use the _**true**_ value.<br/>
 - _**`onRealtimeDataArrival`**_ : The callback for real time data message arrival.
 
 >**_Example_**<br/>
+```java
+     GfeedClient gc=new GfeedClient(url,
+			apikey);
+	try {
+		Thread.sleep(5000);
+	 
+     gc.streamRealTimeData("NSE","SBIN",new OnRealtimeDataArrival(){
+         @Override
+         public void onRealtimedataArrival(SubscribeRealTimeResponse response){
+           System.out.println("-------REALTIME DATA-------");
+           System.out.println(response.toString());
+         }
+     });
+
+```
