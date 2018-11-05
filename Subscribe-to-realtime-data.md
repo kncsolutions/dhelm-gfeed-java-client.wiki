@@ -81,3 +81,20 @@ This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
 System.out.println(response.getLastTradedTime());
 System.out.println(response.getserverTime());
 ```
+
+# Changelog
+Using version 1.0.1-SNAPSHOT, you have to use callback to stream real time data. Following methods are to be called for the purpose.<br/>
+```java
+public void streamRealTimeData(String exchange,String instrumentIdentifier,OnRealtimeDataArrival onRealtimeDataArrival) {
+..................
+}
+
+```
+or
+```java
+public void streamRealTimeData(String exchange,String instrumentIdentifier,
+		 Map<String,Boolean> optionalParams,OnRealtimeDataArrival onRealtimeDataArrival) {
+....................
+}
+
+```
