@@ -123,3 +123,4 @@ To unsubscribe use the _**true**_ value.<br/>
      });
 
 ```
+The successful call to the api will fire the callback `OnRealtimeDataArrival()` and you will receive the response in `onRealtimedataArrival(SubscribeRealTimeResponse response)` as parameter. The response structure is same as previous.
