@@ -68,3 +68,50 @@ This returns the last traded time in **_"yyyy-MM-dd'T'HH:mm:ss"_** format.<br/>
 ```java
 System.out.println(response.getLastTradedTime());
 ```
+# Changelog
+Using version 1.0.1-SNAPSHOT, you have to use callback to stream real time snapshot data. Following methods are to be called for the purpose.<br/>
+```java
+public void streamRealTimeSnapshotData(String exchange,String instrumentIdentifier,
+		String periodicity,OnSnapshotDataArrival onSnapshotDataArrival) {{
+..................
+}
+
+```
+or
+```java
+public void streamRealTimeSnapshotData(String exchange,String instrumentIdentifier,
+		String periodicity,Map<String,Boolean> optionalParams,OnSnapshotDataArrival onSnapshotDataArrival) {
+
+....................
+}
+
+```
+**The necessary parameters:**<br/>
+- _**`exchange`**_ : The value must be from the list of exchanges which you can get by calling the [getSubscribedExchanges()](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Getting-the-list-for-subscribed-exchanges.)  method.<br/>
+- _**`instrumentIdentifier`**_ : You have to pass the identifier for the instrument as a parameter. The identifier you can find by calling the [getAllInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Get-instruments-listed-in-an--exchange) or [getSearchedInstruments(...)](https://github.com/kncsolutions/dhelm-gfeed-client/wiki/Search-instruments-with-keyword) methods.<br/>
+- _**`periodicity`**_ : The valid value is from the set _**{Constants.PERIODICITY_MINUTE,Constants.PERIODICITY_HOUR}**_.<br/>
+In the second variant there is an optional parameter.<br/>
+- _**`optionalParams`**_ : The _**<Key,value>**_ pair is <`Constants.UNSUBSCRIBE_KEY`,_**value**_><br/>
+where value is either_**true**_ or _**false**_.
+To unsubscribe use the _**true**_ value.
+- _**`onRealtimeDataArrival`**_ : The callback for real time data message arrival.
+
+>**_Example_**<br/>
+```java
+     GfeedClient gc=new GfeedClient(url,
+			apikey);
+	try {
+		Thread.sleep(5000);
+	 
+    gc.streamRealTimeSnapshotData("NSE","SBIN",Constants.PERIODICITY_MINUTE,new OnSnapshotDataArrival(){
+         @Override
+         public void onSnapshotdataArrival(SubscribeSnapshotResponse response){
+           System.out.println("-------SNAPSHOT DATA-------");
+           System.out.println(response.toString());
+         }
+     });
+
+
+```
+The successful call to the api will fire the callback `OnSnapshotDataArrival()` and you will receive the response in ` onSnapshotdataArrival(SubscribeSnapshotResponse response)` as parameter. The response structure is same as previous.<br/>
+[**NB:** The ` getRealTimeSnapshotData(..)` methods are not available in version 1.0.1-SNAPSHOT]
